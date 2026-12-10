@@ -35,7 +35,7 @@ html_content = f"""<!DOCTYPE html>
     ul {{ list-style: none; padding: 0; }}
     li {{ margin-bottom: 12px; padding-bottom: 12px; border-bottom: 1px solid #eee; }}
     a {{ text-decoration: none; color: white; font-size: 1.1em; font-weight: bold; background: linear-gradient(skyblue, blue); border-radius: 5px; padding: 5px; }}
-    a:hover {{ text-decoration: underline; }}
+    a:hover {{ text-decoration: none; box-shadow: 5px 5px 15px lightgray; }}
   </style>
 </head>
 <body>
